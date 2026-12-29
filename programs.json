@@ -1,0 +1,194 @@
+[
+  {
+    "id": "ug-cs",
+    "university": "University of Ghana (UG)",
+    "campus": "Legon, Accra (Greater Accra Region)",
+    "faculty": "School of Physical and Mathematical Sciences",
+    "type": "Public University",
+    "program": "BSc. Computer Science",
+    "cutoff": 10,
+    "requiredElectives": [
+      "Elective Mathematics"
+    ],
+    "acceptsD7": false,
+    "entranceExam": "No Entrance Exam \u2014 Direct Cut-Off Admission",
+    "note": "Requires strong grades in Core and Elective Mathematics."
+  },
+  {
+    "id": "ug-ba",
+    "university": "University of Ghana (UG)",
+    "campus": "Legon, Accra (Greater Accra Region)",
+    "faculty": "University of Ghana Business School (UGBS)",
+    "type": "Public University",
+    "program": "BSc. Administration (Accounting / Banking & Finance / HRM)",
+    "cutoff": 11,
+    "requiredElectives": [],
+    "acceptsD7": false,
+    "entranceExam": "No Entrance Exam \u2014 Direct Cut-Off Admission",
+    "note": "Open to Business, General Arts, and General Science applicants."
+  },
+  {
+    "id": "knust-nursing",
+    "university": "Kwame Nkrumah University of Science and Technology (KNUST)",
+    "campus": "Kumasi (Ashanti Region)",
+    "faculty": "Faculty of Allied Health Sciences",
+    "type": "Public University",
+    "program": "BSc. Nursing / Midwifery",
+    "cutoff": 10,
+    "requiredElectives": [
+      "Biology",
+      "Chemistry"
+    ],
+    "acceptsD7": false,
+    "entranceExam": "Selection Interview Required for Shortlisted Candidates",
+    "note": "Strictly requires credit passes in Biology, Chemistry, and Physics or Elective Maths."
+  },
+  {
+    "id": "knust-econ",
+    "university": "Kwame Nkrumah University of Science and Technology (KNUST)",
+    "campus": "Kumasi (Ashanti Region)",
+    "faculty": "Faculty of Social Sciences",
+    "type": "Public University",
+    "program": "BA. Economics",
+    "cutoff": 13,
+    "requiredElectives": [
+      "Economics"
+    ],
+    "acceptsD7": false,
+    "entranceExam": "No Entrance Exam \u2014 Direct Cut-Off Admission",
+    "note": "Elective Economics with at least C6 is mandatory."
+  },
+  {
+    "id": "ucc-bcom",
+    "university": "University of Cape Coast (UCC)",
+    "campus": "Cape Coast (Central Region)",
+    "faculty": "School of Business",
+    "type": "Public University",
+    "program": "Bachelor of Commerce (Accounting / Finance / HRM)",
+    "cutoff": 14,
+    "requiredElectives": [],
+    "acceptsD7": false,
+    "entranceExam": "No Entrance Exam \u2014 Direct Cut-Off Admission",
+    "note": "Strong placement record for Business and Economics students."
+  },
+  {
+    "id": "uds-nursing",
+    "university": "University for Development Studies (UDS)",
+    "campus": "Tamale (Northern Region)",
+    "faculty": "School of Nursing and Midwifery",
+    "type": "Public University",
+    "program": "BSc. Nursing",
+    "cutoff": 14,
+    "requiredElectives": [
+      "Biology",
+      "Chemistry"
+    ],
+    "acceptsD7": false,
+    "entranceExam": "Entrance Interview Conducted at Tamale Campus",
+    "note": "Leading health sciences hub in Northern Ghana."
+  },
+  {
+    "id": "uds-agric",
+    "university": "University for Development Studies (UDS)",
+    "campus": "Nyankpala (Northern Region)",
+    "faculty": "Faculty of Agriculture, Food and Consumer Sciences",
+    "type": "Public University",
+    "program": "BSc. Agricultural Technology / Agribusiness",
+    "cutoff": 24,
+    "requiredElectives": [],
+    "acceptsD7": false,
+    "entranceExam": "No Entrance Exam \u2014 Direct Cut-Off Admission",
+    "note": "Accepts Agricultural Science, General Science, and Home Economics applicants."
+  },
+  {
+    "id": "ubids-it",
+    "university": "SDD University of Business & Integrated Development Studies (SDD-UBIDS)",
+    "campus": "Bamahu, Wa (Upper West Region)",
+    "faculty": "Faculty of Information and Communication Technology",
+    "type": "Public University",
+    "program": "BSc. Information Technology / Computer Science",
+    "cutoff": 22,
+    "requiredElectives": [],
+    "acceptsD7": false,
+    "entranceExam": "No Entrance Exam \u2014 Direct Cut-Off Admission",
+    "note": "Credit pass (C6 or better) in Core Mathematics is strictly checked."
+  },
+  {
+    "id": "ubids-ids",
+    "university": "SDD University of Business & Integrated Development Studies (SDD-UBIDS)",
+    "campus": "Bamahu, Wa (Upper West Region)",
+    "faculty": "Faculty of Integrated Development Studies",
+    "type": "Public University",
+    "program": "BA. Integrated Development Studies / Social & Development Admin",
+    "cutoff": 24,
+    "requiredElectives": [],
+    "acceptsD7": false,
+    "entranceExam": "No Entrance Exam \u2014 Direct Cut-Off Admission",
+    "note": "Popular multi-disciplinary degree for Arts and Business candidates."
+  },
+  {
+    "id": "ckt-utas-cs",
+    "university": "C. K. Tedam University of Technology and Applied Sciences (CKT-UTAS)",
+    "campus": "Navrongo (Upper East Region)",
+    "faculty": "School of Computing and Information Sciences",
+    "type": "Public University",
+    "program": "BSc. Computer Science / Software Engineering",
+    "cutoff": 22,
+    "requiredElectives": [],
+    "acceptsD7": false,
+    "entranceExam": "No Entrance Exam \u2014 Direct Cut-Off Admission",
+    "note": "Focused technology university in the Upper East Region."
+  },
+  {
+    "id": "uew-bed",
+    "university": "University of Education, Winneba (UEW)",
+    "campus": "Winneba / Ajumako (Central Region)",
+    "faculty": "Faculty of Educational Studies",
+    "type": "Public University",
+    "program": "B.Ed. Social Studies / English / Guidance & Counselling",
+    "cutoff": 22,
+    "requiredElectives": [],
+    "acceptsD7": false,
+    "entranceExam": "No Entrance Exam \u2014 Direct Cut-Off Admission",
+    "note": "Direct pathway to Ghana Education Service (GES) teaching placement."
+  },
+  {
+    "id": "nmtc-rgn",
+    "university": "Nursing & Midwifery Training Colleges (NMTC)",
+    "campus": "Tamale / Bolgatanga / Wa / Korle-Bu / Kumasi",
+    "faculty": "Ministry of Health Training Institutions",
+    "type": "Nursing Training",
+    "program": "Diploma in Registered General Nursing (RGN) / Midwifery",
+    "cutoff": 24,
+    "requiredElectives": [],
+    "acceptsD7": false,
+    "entranceExam": "Mandatory Ministry of Health Selection Interview",
+    "note": "Open to General Science, General Arts, and Home Economics candidates with A1\u2013C6."
+  },
+  {
+    "id": "coe-bed",
+    "university": "Public Colleges of Education (Bagabaga / Tumu / Gbewaa / Wesley)",
+    "campus": "Nationwide (46 Accredited Colleges)",
+    "faculty": "Affiliated to UG, KNUST, UCC, UDS & UEW",
+    "type": "Teacher Training",
+    "program": "4-Year B.Ed. Primary / Junior High School Education",
+    "cutoff": 30,
+    "requiredElectives": [],
+    "acceptsD7": false,
+    "entranceExam": "No Entrance Exam \u2014 Direct GTEC Cut-Off Admission + Trainee Allowance",
+    "note": "Includes monthly teacher trainee allowance and automatic GES posting after graduation."
+  },
+  {
+    "id": "tatu-hnd",
+    "university": "Tamale Technical University (TaTU) & Regional Technical Universities",
+    "campus": "Tamale / Bolga / Wa / Kumasi / Accra",
+    "faculty": "Faculty of Business & Applied Sciences",
+    "type": "Technical University",
+    "program": "HND Accountancy / Secretaryship / ICT / Hospitality / Engineering",
+    "cutoff": 34,
+    "requiredElectives": [],
+    "acceptsD7": true,
+    "entranceExam": "No Entrance Exam \u2014 Direct Cut-Off Admission",
+    "note": "Accepts candidates with D7 in one or two subjects as well as NVTI Certificate II holders."
+  }
+]
