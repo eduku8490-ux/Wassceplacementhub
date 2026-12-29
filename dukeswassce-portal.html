@@ -1,0 +1,1454 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>DukesWASSCE Advisory &amp; Tertiary Placement Portal</title>
+  <style>
+    :root {
+      --bg-body: #F8FAFC;
+      --bg-surface: #FFFFFF;
+      --bg-subtle: #F1F5F9;
+      --navy-900: #0B192C;
+      --navy-800: #152A46;
+      --navy-700: #1E3A5F;
+      --gold-600: #B45309;
+      --gold-500: #D97706;
+      --gold-100: #FEF3C7;
+      --emerald-700: #047857;
+      --emerald-100: #D1FAE5;
+      --amber-700: #B45309;
+      --amber-100: #FEF3C7;
+      --blue-700: #1D4ED8;
+      --blue-100: #DBEAFE;
+      --text-main: #0F172A;
+      --text-muted: #475569;
+      --border: #E2E8F0;
+      --shadow-sm: 0 1px 3px rgba(11, 25, 44, 0.06);
+      --shadow-md: 0 10px 25px -5px rgba(11, 25, 44, 0.08), 0 4px 10px -6px rgba(11, 25, 44, 0.04);
+      --radius-lg: 14px;
+      --radius-md: 10px;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      background-color: var(--bg-body);
+      color: var(--text-main);
+      line-height: 1.55;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    .topbar {
+      background-color: var(--navy-900);
+      color: #FFFFFF;
+      border-bottom: 3px solid var(--gold-500);
+      position: sticky;
+      top: 0;
+      z-index: 50;
+    }
+
+    .topbar-inner {
+      max-width: 1080px;
+      margin: 0 auto;
+      padding: 14px 20px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+    }
+
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+    }
+
+    .brand-crest {
+      width: 40px;
+      height: 40px;
+      border-radius: 10px;
+      background: linear-gradient(135deg, var(--gold-500), #92400E);
+      color: #FFFFFF;
+      font-weight: 800;
+      font-size: 16px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      letter-spacing: 0.5px;
+      box-shadow: 0 2px 6px rgba(0, 0, 0, 0.25);
+      flex-shrink: 0;
+    }
+
+    .brand-title {
+      font-family: Georgia, "Times New Roman", serif;
+      font-size: 19px;
+      font-weight: 700;
+      letter-spacing: 0.2px;
+      color: #FFFFFF;
+    }
+
+    .brand-sub {
+      font-size: 11.5px;
+      color: #CBD5E1;
+      display: block;
+    }
+
+    .trust-pill {
+      background-color: rgba(255, 255, 255, 0.08);
+      border: 1px solid rgba(255, 255, 255, 0.16);
+      padding: 6px 12px;
+      border-radius: 999px;
+      font-size: 12px;
+      color: #F8FAFC;
+      white-space: nowrap;
+    }
+
+    .hero {
+      background: linear-gradient(180deg, var(--navy-900) 0%, var(--navy-800) 100%);
+      color: #FFFFFF;
+      padding: 36px 20px 56px;
+    }
+
+    .hero-inner {
+      max-width: 1080px;
+      margin: 0 auto;
+    }
+
+    .hero-kicker {
+      display: inline-block;
+      font-size: 11.5px;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 1px;
+      color: #FCD34D;
+      margin-bottom: 10px;
+    }
+
+    .hero h1 {
+      font-family: Georgia, "Times New Roman", serif;
+      font-size: clamp(24px, 3.6vw, 34px);
+      font-weight: 700;
+      line-height: 1.25;
+      max-width: 780px;
+      margin-bottom: 12px;
+    }
+
+    .hero p {
+      color: #CBD5E1;
+      font-size: 15px;
+      max-width: 720px;
+    }
+
+    .container {
+      max-width: 1080px;
+      margin: -30px auto 48px;
+      padding: 0 20px;
+    }
+
+    .steps-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 14px;
+      margin-bottom: 24px;
+    }
+
+    .step-card {
+      background: var(--bg-surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-md);
+      padding: 16px;
+      box-shadow: var(--shadow-sm);
+    }
+
+    .step-num {
+      display: inline-block;
+      font-size: 11px;
+      font-weight: 700;
+      color: var(--navy-900);
+      background: var(--gold-100);
+      border: 1px solid #FDE68A;
+      padding: 2px 9px;
+      border-radius: 999px;
+      margin-bottom: 8px;
+    }
+
+    .step-card h3 {
+      font-size: 14px;
+      font-weight: 700;
+      color: var(--navy-900);
+      margin-bottom: 4px;
+    }
+
+    .step-card p {
+      font-size: 12.5px;
+      color: var(--text-muted);
+    }
+
+    .card {
+      background: var(--bg-surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-lg);
+      padding: 24px;
+      box-shadow: var(--shadow-md);
+      margin-bottom: 24px;
+    }
+
+    .section-header {
+      border-bottom: 1px solid var(--border);
+      padding-bottom: 14px;
+      margin-bottom: 20px;
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      gap: 10px;
+    }
+
+    .section-header h2 {
+      font-family: Georgia, "Times New Roman", serif;
+      font-size: 20px;
+      color: var(--navy-900);
+    }
+
+    .section-header span {
+      font-size: 12.5px;
+      color: var(--text-muted);
+    }
+
+    .form-grid-3 {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 14px;
+      margin-bottom: 20px;
+    }
+
+    .form-grid-4 {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(190px, 1fr));
+      gap: 14px;
+      margin-bottom: 22px;
+    }
+
+    .field label {
+      display: block;
+      font-size: 12px;
+      font-weight: 700;
+      color: var(--navy-800);
+      margin-bottom: 6px;
+      text-transform: uppercase;
+      letter-spacing: 0.3px;
+    }
+
+    .field input,
+    .field select {
+      width: 100%;
+      padding: 11px 12px;
+      border: 1px solid #CBD5E1;
+      border-radius: 8px;
+      font-size: 14px;
+      color: var(--text-main);
+      background-color: #FFFFFF;
+      transition: border-color 0.15s, box-shadow 0.15s;
+    }
+
+    .field input:focus,
+    .field select:focus {
+      outline: none;
+      border-color: var(--navy-700);
+      box-shadow: 0 0 0 3px rgba(30, 58, 95, 0.12);
+    }
+
+    .sub-heading {
+      font-size: 13.5px;
+      font-weight: 700;
+      color: var(--navy-900);
+      margin: 18px 0 10px;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 6px;
+    }
+
+    .sub-heading small {
+      font-weight: 400;
+      color: var(--text-muted);
+      font-size: 12px;
+    }
+
+    .elective-rows {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(290px, 1fr));
+      gap: 12px;
+      margin-bottom: 22px;
+    }
+
+    .elective-row {
+      display: grid;
+      grid-template-columns: 1fr 95px;
+      gap: 8px;
+      background: var(--bg-subtle);
+      padding: 10px;
+      border-radius: 8px;
+      border: 1px solid var(--border);
+    }
+
+    .elective-row select {
+      padding: 9px 10px;
+      border: 1px solid #CBD5E1;
+      border-radius: 6px;
+      font-size: 13.5px;
+      background: #FFFFFF;
+      color: var(--text-main);
+    }
+
+    .btn-primary {
+      width: 100%;
+      background: var(--navy-900);
+      color: #FFFFFF;
+      border: none;
+      padding: 14px 20px;
+      font-size: 15px;
+      font-weight: 700;
+      border-radius: 10px;
+      cursor: pointer;
+      transition: background 0.2s;
+    }
+
+    .btn-primary:hover {
+      background: var(--navy-700);
+    }
+
+    .btn-gold {
+      background: linear-gradient(135deg, var(--gold-500), var(--gold-600));
+      color: #FFFFFF;
+      border: none;
+      padding: 14px 26px;
+      font-size: 15px;
+      font-weight: 700;
+      border-radius: 10px;
+      cursor: pointer;
+      box-shadow: 0 4px 14px rgba(180, 83, 9, 0.3);
+      transition: opacity 0.2s;
+    }
+
+    .btn-gold:hover {
+      opacity: 0.94;
+    }
+
+    .btn-outline {
+      background: #FFFFFF;
+      color: var(--navy-900);
+      border: 1px solid #CBD5E1;
+      padding: 9px 16px;
+      font-size: 13px;
+      font-weight: 700;
+      border-radius: 8px;
+      cursor: pointer;
+    }
+
+    .btn-outline:hover {
+      background: var(--bg-subtle);
+    }
+
+    .hidden {
+      display: none !important;
+    }
+
+    .metrics-bar {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(160px, 1fr));
+      gap: 14px;
+      margin-bottom: 18px;
+    }
+
+    .metric-box {
+      background: var(--bg-subtle);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 14px 16px;
+    }
+
+    .metric-box .label {
+      font-size: 11px;
+      font-weight: 700;
+      text-transform: uppercase;
+      color: var(--text-muted);
+      letter-spacing: 0.4px;
+    }
+
+    .metric-box .value {
+      font-family: Georgia, "Times New Roman", serif;
+      font-size: 26px;
+      font-weight: 700;
+      color: var(--navy-900);
+      margin-top: 2px;
+    }
+
+    .alert-box {
+      border-radius: 10px;
+      padding: 14px 16px;
+      font-size: 13.5px;
+      margin-bottom: 18px;
+      border-left: 4px solid;
+    }
+
+    .alert-warn {
+      background: var(--amber-100);
+      border-color: var(--amber-700);
+      color: #78350F;
+    }
+
+    .alert-info {
+      background: var(--blue-100);
+      border-color: var(--blue-700);
+      color: #1E3A8A;
+    }
+
+    .filter-tabs {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-bottom: 16px;
+    }
+
+    .tab-btn {
+      padding: 7px 14px;
+      font-size: 12.5px;
+      font-weight: 600;
+      border-radius: 999px;
+      border: 1px solid var(--border);
+      background: var(--bg-subtle);
+      color: var(--text-muted);
+      cursor: pointer;
+    }
+
+    .tab-btn.active {
+      background: var(--navy-900);
+      color: #FFFFFF;
+      border-color: var(--navy-900);
+    }
+
+    .program-list {
+      display: grid;
+      gap: 14px;
+    }
+
+    .program-item {
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 18px;
+      background: #FFFFFF;
+    }
+
+    .prog-top {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: flex-start;
+      gap: 10px;
+      margin-bottom: 10px;
+    }
+
+    .prog-uni {
+      font-size: 12.5px;
+      font-weight: 700;
+      color: var(--navy-700);
+      text-transform: uppercase;
+      letter-spacing: 0.3px;
+    }
+
+    .prog-title {
+      font-family: Georgia, "Times New Roman", serif;
+      font-size: 17px;
+      font-weight: 700;
+      color: var(--navy-900);
+      margin-top: 2px;
+    }
+
+    .badge {
+      display: inline-block;
+      padding: 4px 10px;
+      border-radius: 999px;
+      font-size: 11.5px;
+      font-weight: 700;
+    }
+
+    .badge-high {
+      background: var(--emerald-100);
+      color: var(--emerald-700);
+    }
+
+    .badge-comp {
+      background: var(--amber-100);
+      color: var(--amber-700);
+    }
+
+    .badge-alt {
+      background: var(--blue-100);
+      color: var(--blue-700);
+    }
+
+    .prog-meta {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+      gap: 8px;
+      background: var(--bg-subtle);
+      padding: 10px 12px;
+      border-radius: 8px;
+      font-size: 12.5px;
+      color: var(--text-main);
+    }
+
+    .prog-meta strong {
+      color: var(--navy-900);
+    }
+
+    .paywall-box {
+      margin-top: 20px;
+      background: linear-gradient(135deg, #0B192C 0%, #1E3A5F 100%);
+      color: #FFFFFF;
+      border-radius: 14px;
+      padding: 26px 22px;
+      text-align: center;
+      border: 2px solid var(--gold-500);
+    }
+
+    .paywall-box h3 {
+      font-family: Georgia, "Times New Roman", serif;
+      font-size: 21px;
+      margin-bottom: 8px;
+    }
+
+    .paywall-box p {
+      font-size: 14px;
+      color: #E2E8F0;
+      max-width: 600px;
+      margin: 0 auto 16px;
+    }
+
+    .paywall-features {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 12px;
+      margin-bottom: 20px;
+      font-size: 12.5px;
+      color: #FCD34D;
+    }
+
+    .demo-note {
+      display: block;
+      margin-top: 10px;
+      font-size: 11.5px;
+      color: #CBD5E1;
+    }
+
+    .counselor-box {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin-top: 12px;
+    }
+
+    .counselor-box input {
+      flex: 1;
+      min-width: 220px;
+      padding: 11px 14px;
+      border: 1px solid #CBD5E1;
+      border-radius: 8px;
+      font-size: 14px;
+    }
+
+    .counselor-reply {
+      margin-top: 14px;
+      background: var(--bg-subtle);
+      border-left: 4px solid var(--navy-900);
+      padding: 14px 16px;
+      border-radius: 8px;
+      font-size: 14px;
+      color: var(--text-main);
+    }
+
+    footer {
+      border-top: 1px solid var(--border);
+      background: #FFFFFF;
+      padding: 24px 20px;
+      text-align: center;
+      font-size: 12.5px;
+      color: var(--text-muted);
+    }
+
+    @media print {
+      body {
+        background: #FFFFFF;
+        color: #000000;
+      }
+      .topbar, .hero, .steps-grid, #entrySection, #paywallGate, #counselorSection, .filter-tabs, .no-print, footer {
+        display: none !important;
+      }
+      .container {
+        margin: 0;
+        padding: 0;
+        max-width: 100%;
+      }
+      .card {
+        box-shadow: none;
+        border: none;
+        padding: 0;
+      }
+      #printHeader {
+        display: block !important;
+        border-bottom: 2px solid #0B192C;
+        padding-bottom: 12px;
+        margin-bottom: 18px;
+      }
+      .program-item {
+        break-inside: avoid;
+        border: 1px solid #CBD5E1;
+        margin-bottom: 10px;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <header class="topbar">
+    <div class="topbar-inner">
+      <div class="brand">
+        <div class="brand-crest">DW</div>
+        <div>
+          <div class="brand-title">DukesWASSCE Advisory</div>
+          <span class="brand-sub">Official Tertiary Admissions &amp; Placement Desk • Ghana</span>
+        </div>
+      </div>
+      <div class="trust-pill">2026 / 2027 Admissions Cycle</div>
+    </div>
+  </header>
+
+  <section class="hero">
+    <div class="hero-inner">
+      <span class="hero-kicker">Verified Cut-Off &amp; Eligibility Assessment</span>
+      <h1>Know Every University, Nursing &amp; Training College Program You Qualify For Before Buying Forms.</h1>
+      <p>Avoid wasted application vouchers. Enter your SHS or NVTI program and WASSCE grades to verify your exact Best-6 aggregate, admission probability, faculty placement, and entrance exam requirements.</p>
+    </div>
+  </section>
+
+  <main class="container">
+
+    <section class="steps-grid" aria-label="How to use this portal">
+      <div class="step-card">
+        <span class="step-num">Step 1</span>
+        <h3>Select SHS / NVTI Track</h3>
+        <p>Choose your exact high school department to load your official WAEC elective subjects.</p>
+      </div>
+      <div class="step-card">
+        <span class="step-num">Step 2</span>
+        <h3>Enter Core &amp; Electives</h3>
+        <p>Input your 4 core subjects and 4 electives. Our system computes your strict Best-6 aggregate.</p>
+      </div>
+      <div class="step-card">
+        <span class="step-num">Step 3</span>
+        <h3>Review Eligibility</h3>
+        <p>Preview your aggregate score, D7/E8/F9 compliance alerts, and total qualifying institutions.</p>
+      </div>
+      <div class="step-card">
+        <span class="step-num">Step 4</span>
+        <h3>Unlock Full Dossier &amp; PDF</h3>
+        <p>Access all universities, faculties, campus locations, entrance exam notes, and print your PDF report.</p>
+      </div>
+    </section>
+
+    <section id="entrySection" class="card">
+      <div class="section-header">
+        <h2>Candidate Academic Profile</h2>
+        <span>All calculations follow official GTEC &amp; WAEC grading standards</span>
+      </div>
+
+      <div class="form-grid-3">
+        <div class="field">
+          <label for="candidateName">Candidate Full Name</label>
+          <input type="text" id="candidateName" placeholder="e.g., Mensah Abena Serwaa" />
+        </div>
+        <div class="field">
+          <label for="candidateEmail">Email Address (For Receipt)</label>
+          <input type="email" id="candidateEmail" placeholder="e.g., abena.mensah@gmail.com" />
+        </div>
+        <div class="field">
+          <label for="shsDepartment">SHS / NVTI Department *</label>
+          <select id="shsDepartment"></select>
+        </div>
+      </div>
+
+      <div class="sub-heading">
+        <span>Core Subjects (4 Required)</span>
+        <small>English, Core Maths + Best of Science or Social Studies counted</small>
+      </div>
+      <div class="form-grid-4">
+        <div class="field">
+          <label for="coreEnglish">English Language</label>
+          <select id="coreEnglish" class="grade-dropdown"></select>
+        </div>
+        <div class="field">
+          <label for="coreMaths">Core Mathematics</label>
+          <select id="coreMaths" class="grade-dropdown"></select>
+        </div>
+        <div class="field">
+          <label for="coreScience">Integrated Science</label>
+          <select id="coreScience" class="grade-dropdown"></select>
+        </div>
+        <div class="field">
+          <label for="coreSocial">Social Studies</label>
+          <select id="coreSocial" class="grade-dropdown"></select>
+        </div>
+      </div>
+
+      <div class="sub-heading">
+        <span>Department Elective Subjects (Select 4 Subjects &amp; Grades)</span>
+        <small id="electiveCountLabel">16 department electives loaded</small>
+      </div>
+      <div id="electiveRowsContainer" class="elective-rows"></div>
+
+      <button id="evaluateBtn" class="btn-primary">
+        Verify My Aggregate &amp; Qualifying Programs
+      </button>
+    </section>
+
+    <section id="resultsSection" class="card hidden">
+
+      <div id="printHeader" class="hidden">
+        <h2 style="font-family: Georgia, serif; color: #0B192C; font-size: 22px;">OFFICIAL TERTIARY PLACEMENT &amp; ELIGIBILITY DOSSIER</h2>
+        <p style="font-size: 13px; color: #334155; margin-top: 4px;">
+          <strong>Candidate:</strong> <span id="printCandidateName"></span> &nbsp;|&nbsp;
+          <strong>Program Track:</strong> <span id="printDepartment"></span> &nbsp;|&nbsp;
+          <strong>Receipt Ref:</strong> <span id="printReceiptRef"></span>
+        </p>
+      </div>
+
+      <div class="section-header">
+        <div>
+          <h2>Tertiary Eligibility Assessment</h2>
+          <span id="candidateSubtitle">Prepared for Candidate</span>
+        </div>
+        <button id="printPdfBtn" class="btn-outline hidden no-print" onclick="window.print()">
+          Download / Print Official PDF Report
+        </button>
+      </div>
+
+      <div class="metrics-bar">
+        <div class="metric-box">
+          <div class="label">Best-6 Aggregate</div>
+          <div class="value" id="metricAggregate">--</div>
+        </div>
+        <div class="metric-box">
+          <div class="label">Qualifying Programs</div>
+          <div class="value" id="metricTotal">--</div>
+        </div>
+        <div class="metric-box">
+          <div class="label">High Admission Chance</div>
+          <div class="value" id="metricHighChance" style="color: var(--emerald-700);">--</div>
+        </div>
+        <div class="metric-box">
+          <div class="label">Core &amp; Elective Status</div>
+          <div class="value" id="metricGradeStatus" style="font-size: 18px; padding-top: 6px;">--</div>
+        </div>
+      </div>
+
+      <div id="d7AdvisoryBanner" class="alert-box alert-warn hidden">
+        <strong>Strict Admission Notice (D7 / E8 / F9 Detected):</strong> Public degree universities (UG, KNUST, UCC, UDS, UEW, SDD-UBIDS) strictly require <strong>A1–C6</strong> in your 3 core and 3 best elective subjects. Your report automatically filters out restricted degree programs and highlights <strong>Technical Universities (HND/Diploma), Nursing/Health Assistants, and Private Universities</strong> that accept your current grades.
+      </div>
+
+      <div id="trainingVerdictBox" class="alert-box alert-info"></div>
+
+      <div id="filterTabs" class="filter-tabs hidden no-print">
+        <button class="tab-btn active" data-filter="ALL">All Qualifying Programs</button>
+        <button class="tab-btn" data-filter="Public University">Public Universities</button>
+        <button class="tab-btn" data-filter="Nursing & Health">Nursing &amp; Health Training</button>
+        <button class="tab-btn" data-filter="Teacher Training">Colleges of Education</button>
+        <button class="tab-btn" data-filter="Technical & Private">Technical &amp; Private Universities</button>
+      </div>
+
+      <div id="programsContainer" class="program-list"></div>
+
+      <div id="paywallGate" class="paywall-box">
+        <h3>Unlock Your Complete Tertiary Placement Dossier</h3>
+        <p>You qualify for <strong id="gateCountText">0</strong> accredited programs across Ghana. Unlock the full institutional report to view every university, faculty, campus location, cut-off aggregate, and entrance exam requirement.</p>
+        <div class="paywall-features">
+          <span>✓ All Public &amp; Technical Universities</span>
+          <span>✓ Faculty &amp; Campus Locations</span>
+          <span>✓ Entrance Exam &amp; Interview Alerts</span>
+          <span>✓ Printable Official PDF Report</span>
+        </div>
+        <button id="payUnlockBtn" class="btn-gold">
+          Pay GH₵ 20.00 via Mobile Money / Card to Unlock All
+        </button>
+        <span class="demo-note">Instant verification • Generates permanent printable PDF dossier</span>
+      </div>
+
+    </section>
+
+    <section id="counselorSection" class="card hidden no-print">
+      <div class="section-header">
+        <div>
+          <h2>Admissions &amp; Career Guidance Desk</h2>
+          <span>Ask follow-up questions about cut-offs, interviews, or alternative routes</span>
+        </div>
+      </div>
+      <div class="counselor-box">
+        <input type="text" id="advisorQuestion" placeholder="e.g., Should I choose Nursing Training or BSc. Public Health with my aggregate?" />
+        <button id="askAdvisorBtn" class="btn-primary" style="width: auto; padding: 11px 20px;">Ask Advisor</button>
+      </div>
+      <div id="advisorReply" class="counselor-reply hidden"></div>
+    </section>
+
+  </main>
+
+  <footer>
+    DukesWASSCE Advisory &amp; Tertiary Placement Portal • Accra &amp; Tamale, Ghana • Cut-off points reflect recent GTEC, Nursing &amp; Midwifery Council, and GTEC-accredited institutional admissions benchmarks.
+  </footer>
+
+  <script>
+// ============================================================================
+// DUKESWASSCE ADVISORY - COMPLETE SHS/NVTI CURRICULUM & PLACEMENT ENGINE
+// ============================================================================
+
+const GRADE_POINTS = {
+  A1: 1, B2: 2, B3: 3, C4: 4, C5: 5, C6: 6, D7: 7, E8: 8, F9: 9
+};
+
+const SHS_DEPARTMENTS = {
+  "General Science": [
+    "Elective Mathematics", "Physics", "Chemistry", "Biology",
+    "Geography", "Information & Communication Technology (ICT)",
+    "Technical Drawing", "Applied Electricity", "Electronics",
+    "General Agriculture", "Animal Husbandry", "Crop Husbandry & Horticulture",
+    "Food and Nutrition", "French", "Music", "Physical Education"
+  ],
+  "General Arts": [
+    "Literature in English", "History", "Government", "Economics",
+    "Geography", "Christian Religious Studies (CRS)", "Islamic Religious Studies (IRS)",
+    "French", "Elective Mathematics", "Ghanaian Language (Twi/Ga/Ewe/Dagbani)",
+    "General Knowledge in Art (GKA)", "Music", "Information & Communication Technology (ICT)",
+    "Traditional Religion", "Social & Cultural Studies", "Arabic"
+  ],
+  "Business": [
+    "Financial Accounting", "Business Management", "Principles of Cost Accounting",
+    "Economics", "Elective Mathematics", "Information & Communication Technology (ICT)",
+    "French", "Typewriting", "Clerical Office Duties", "Commerce",
+    "Geography", "Government", "History", "Literature in English",
+    "Christian Religious Studies (CRS)", "Statistics & Business Law"
+  ],
+  "Home Economics": [
+    "Management in Living", "Food and Nutrition", "Clothing and Textiles",
+    "General Knowledge in Art (GKA)", "Biology", "Chemistry",
+    "Economics", "French", "Information & Communication Technology (ICT)",
+    "Picture Making", "Textiles", "Leatherwork", "Basketry",
+    "Ceramics", "Graphic Design", "Catering & Hospitality"
+  ],
+  "Visual Arts": [
+    "General Knowledge in Art (GKA)", "Graphic Design", "Picture Making",
+    "Textiles", "Sculpture", "Ceramics", "Leatherwork", "Basketry",
+    "Jewellery", "Economics", "French", "Literature in English",
+    "Information & Communication Technology (ICT)", "History",
+    "Technical Drawing", "Photography & Digital Media"
+  ],
+  "Agricultural Science": [
+    "General Agriculture", "Animal Husbandry", "Crop Husbandry & Horticulture",
+    "Fisheries", "Forestry", "Chemistry", "Physics",
+    "Elective Mathematics", "Biology", "Geography", "Economics",
+    "Information & Communication Technology (ICT)", "Farm Mechanization",
+    "Soil Science", "Agribusiness Management", "French"
+  ],
+  "Technical / Engineering": [
+    "Technical Drawing", "Applied Electricity", "Electronics",
+    "Auto Mechanics", "Building Construction", "Woodwork",
+    "Metalwork", "Welding & Fabrication", "Elective Mathematics",
+    "Physics", "Chemistry", "Information & Communication Technology (ICT)",
+    "Plumbing & Gas Fitting", "Refrigeration & Air-Conditioning",
+    "Engineering Science", "Economics"
+  ],
+  "NVTI / Vocational & TVET": [
+    "Catering & Hospitality Operations", "Fashion Design & Dressmaking",
+    "Electrical Installation Work", "Motor Vehicle Mechanics",
+    "Building & Construction Craft", "Welding & Fabrication Technology",
+    "Carpentry & Joinery", "Plumbing & Pipe Fitting",
+    "Information Technology & Office Software", "Secretarial & Office Management",
+    "Cosmetology & Beauty Therapy", "Graphic Design & Printing",
+    "Accounting & Bookkeeping", "Refrigeration & Air Conditioning",
+    "Electronics Servicing", "General Textiles & Weaving"
+  ]
+};
+
+const TERTIARY_PROGRAMS = [
+  {
+    id: "ug-med",
+    university: "University of Ghana (UG)",
+    location: "Legon, Accra (Greater Accra Region)",
+    category: "Public University",
+    faculty: "School of Medicine and Dentistry",
+    program: "Bachelor of Medicine & Bachelor of Surgery (MBChB)",
+    cutoff: 7,
+    allowedDepts: ["General Science"],
+    requiredElectives: ["Biology", "Chemistry"],
+    acceptsD7: false,
+    entranceExam: "Yes — Mandatory Written Entrance Exam & Selection Interview",
+    notes: "Requires A1–B3 in Core & Science Electives. Highly competitive."
+  },
+  {
+    id: "knust-pharm",
+    university: "Kwame Nkrumah University of Science & Technology (KNUST)",
+    location: "Kumasi (Ashanti Region)",
+    category: "Public University",
+    faculty: "Faculty of Pharmacy and Pharmaceutical Sciences",
+    program: "Doctor of Pharmacy (PharmD)",
+    cutoff: 8,
+    allowedDepts: ["General Science"],
+    requiredElectives: ["Chemistry", "Biology"],
+    acceptsD7: false,
+    entranceExam: "No Entrance Exam — Strict Aggregate & Core Science Screening",
+    notes: "Physics or Elective Mathematics required as third science elective."
+  },
+  {
+    id: "knust-civil",
+    university: "Kwame Nkrumah University of Science & Technology (KNUST)",
+    location: "Kumasi (Ashanti Region)",
+    category: "Public University",
+    faculty: "College of Engineering",
+    program: "BSc. Civil Engineering",
+    cutoff: 9,
+    allowedDepts: ["General Science", "Technical / Engineering"],
+    requiredElectives: ["Elective Mathematics", "Physics"],
+    acceptsD7: false,
+    entranceExam: "No Entrance Exam — Direct Aggregate Selection",
+    notes: "Strong performance in Elective Maths and Physics is mandatory."
+  },
+  {
+    id: "ug-law",
+    university: "University of Ghana (UG)",
+    location: "Legon, Accra (Greater Accra Region)",
+    category: "Public University",
+    faculty: "University of Ghana School of Law",
+    program: "Bachelor of Laws (LLB)",
+    cutoff: 8,
+    allowedDepts: ["General Arts", "Business", "General Science"],
+    requiredElectives: [],
+    acceptsD7: false,
+    entranceExam: "Yes — Mandatory Law Entrance Examination & Panel Interview",
+    notes: "Open to all strong SHS tracks with A1–C6 in all 6 subjects."
+  },
+  {
+    id: "ug-admin",
+    university: "University of Ghana (UG)",
+    location: "Legon, Accra (Greater Accra Region)",
+    category: "Public University",
+    faculty: "University of Ghana Business School (UGBS)",
+    program: "BSc. Administration (Accounting / Banking & Finance)",
+    cutoff: 10,
+    allowedDepts: ["Business", "General Arts", "General Science"],
+    requiredElectives: [],
+    acceptsD7: false,
+    entranceExam: "No Entrance Exam — Direct Cut-Off Admission",
+    notes: "Business & General Arts applicants with Economics/Maths have priority."
+  },
+  {
+    id: "ucc-com",
+    university: "University of Cape Coast (UCC)",
+    location: "Cape Coast (Central Region)",
+    category: "Public University",
+    faculty: "School of Business",
+    program: "Bachelor of Commerce (Accounting / Finance / HRM)",
+    cutoff: 14,
+    allowedDepts: ["Business", "General Arts", "General Science"],
+    requiredElectives: [],
+    acceptsD7: false,
+    entranceExam: "No Entrance Exam — Direct Cut-Off Admission",
+    notes: "Strong placement record for Business and Economics students."
+  },
+  {
+    id: "uds-nursing",
+    university: "University for Development Studies (UDS)",
+    location: "Tamale (Northern Region)",
+    category: "Public University",
+    faculty: "School of Nursing and Midwifery",
+    program: "BSc. Nursing / BSc. Midwifery",
+    cutoff: 14,
+    allowedDepts: ["General Science", "Home Economics"],
+    requiredElectives: ["Biology"],
+    acceptsD7: false,
+    entranceExam: "Yes — Departmental Selection Interview Required",
+    notes: "Open to General Science and Home Economics (Biology option)."
+  },
+  {
+    id: "uds-agric",
+    university: "University for Development Studies (UDS)",
+    location: "Nyankpala Campus, Tamale (Northern Region)",
+    category: "Public University",
+    faculty: "Faculty of Agriculture, Food and Consumer Sciences",
+    program: "BSc. Agricultural Technology / Agribusiness",
+    cutoff: 24,
+    allowedDepts: ["Agricultural Science", "General Science", "Home Economics", "Business"],
+    requiredElectives: [],
+    acceptsD7: false,
+    entranceExam: "No Entrance Exam — Direct Cut-Off Admission",
+    notes: "Ideal for Agricultural Science and General Science graduates."
+  },
+  {
+    id: "ubids-it",
+    university: "SDD University of Business & Integrated Development Studies (SDD-UBIDS)",
+    location: "Bamahu, Wa (Upper West Region)",
+    category: "Public University",
+    faculty: "Faculty of Information and Communication Technology",
+    program: "BSc. Information Technology / Computer Science",
+    cutoff: 22,
+    allowedDepts: ["General Science", "Business", "General Arts", "Technical / Engineering"],
+    requiredElectives: [],
+    acceptsD7: false,
+    entranceExam: "No Entrance Exam — Direct Cut-Off Admission",
+    notes: "Credit pass (C6 or better) in Core Mathematics is strictly checked."
+  },
+  {
+    id: "ubids-ids",
+    university: "SDD University of Business & Integrated Development Studies (SDD-UBIDS)",
+    location: "Bamahu, Wa (Upper West Region)",
+    category: "Public University",
+    faculty: "Faculty of Integrated Development Studies",
+    program: "BA. Integrated Development Studies / Social & Development Admin",
+    cutoff: 24,
+    allowedDepts: ["General Arts", "Business", "Home Economics", "Visual Arts", "Agricultural Science"],
+    requiredElectives: [],
+    acceptsD7: false,
+    entranceExam: "No Entrance Exam — Direct Cut-Off Admission",
+    notes: "Popular multi-disciplinary degree for Arts and Business candidates."
+  },
+  {
+    id: "uew-bed",
+    university: "University of Education, Winneba (UEW)",
+    location: "Winneba / Ajumako (Central Region)",
+    category: "Public University",
+    faculty: "Faculty of Educational Studies",
+    program: "B.Ed. Social Studies / English / Guidance & Counselling",
+    cutoff: 22,
+    allowedDepts: ["General Arts", "Business", "Home Economics", "Visual Arts"],
+    requiredElectives: [],
+    acceptsD7: false,
+    entranceExam: "No Entrance Exam — Direct Cut-Off Admission",
+    notes: "Direct pathway to Ghana Education Service (GES) teaching placement."
+  },
+  {
+    id: "aamusted-tvet",
+    university: "Akenten Appiah-Menka University (AAMUSTED)",
+    location: "Kumasi & Mampong (Ashanti Region)",
+    category: "Public University",
+    faculty: "Faculty of Technical & Vocational Education",
+    program: "BSc. Construction / Automotive / Catering & Hospitality Education",
+    cutoff: 24,
+    allowedDepts: ["Technical / Engineering", "Home Economics", "Visual Arts", "Agricultural Science", "NVTI / Vocational & TVET"],
+    requiredElectives: [],
+    acceptsD7: false,
+    entranceExam: "No Entrance Exam — Direct Cut-Off Admission",
+    notes: "Accepts Technical, Home Economics, Visual Arts & NVTI Certificate II holders."
+  },
+  {
+    id: "moh-rgn",
+    university: "Ministry of Health Nursing & Midwifery Training Colleges (NMTC)",
+    location: "Tamale, Bolgatanga, Wa, Kumasi, Korle-Bu & Nationwide",
+    category: "Nursing & Health",
+    faculty: "Nursing & Midwifery Council (NMC) Accredited Colleges",
+    program: "Diploma in Registered General Nursing (RGN) / Midwifery",
+    cutoff: 24,
+    allowedDepts: ["General Science", "General Arts", "Home Economics", "Agricultural Science"],
+    requiredElectives: [],
+    acceptsD7: false,
+    entranceExam: "Yes — Mandatory MOH Online Aptitude Screening & Physical Interview",
+    notes: "Requires A1–C6 in English, Core Maths, Integrated Science + 3 Electives."
+  },
+  {
+    id: "moh-nac",
+    university: "Ministry of Health Community Health Nursing Training Schools",
+    location: "Navrongo, Jirapa, Yendi, Winneba, Oda & Nationwide",
+    category: "Nursing & Health",
+    faculty: "Allied Health & Community Nursing Division",
+    program: "Certificate in Nurse Assistant Clinical (NAC) / Preventive (NAP)",
+    cutoff: 30,
+    allowedDepts: ["General Science", "General Arts", "Home Economics", "Business", "Visual Arts", "Agricultural Science"],
+    requiredElectives: [],
+    acceptsD7: true,
+    entranceExam: "Yes — Mandatory MOH Selection Interview",
+    notes: "Accepts aggregate up to 30 (including up to two D7 grades depending on quota)."
+  },
+  {
+    id: "coe-bed",
+    university: "Public Colleges of Education (Bagabaga, Gbewaa, Tumu, Wesley, Tamale CoE)",
+    location: "All 16 Regions of Ghana",
+    category: "Teacher Training",
+    faculty: "Affiliated to UG, KNUST, UCC, UDS & UEW",
+    program: "4-Year Bachelor of Education (B.Ed. Early Grade / Primary / JHS)",
+    cutoff: 28,
+    allowedDepts: ["General Science", "General Arts", "Business", "Home Economics", "Visual Arts", "Agricultural Science", "Technical / Engineering"],
+    requiredElectives: [],
+    acceptsD7: false,
+    entranceExam: "No Entrance Exam — Direct Admission + Student Teacher Allowance",
+    notes: "Requires A1–C6 in English, Core Maths & 3 Electives. Includes monthly allowance."
+  },
+  {
+    id: "tatu-hnd",
+    university: "Tamale Technical University (TaTU) / Kumasi Technical University (KsTU)",
+    location: "Tamale (Northern) / Kumasi (Ashanti)",
+    category: "Technical & Private",
+    faculty: "Faculty of Business & Applied Sciences",
+    program: "HND Accountancy / Marketing / Hotel, Catering & Institutional Management",
+    cutoff: 34,
+    allowedDepts: ["Business", "General Arts", "Home Economics", "Visual Arts", "General Science", "NVTI / Vocational & TVET"],
+    requiredElectives: [],
+    acceptsD7: true,
+    entranceExam: "No Entrance Exam — Direct HND Admission",
+    notes: "Accepts D7 in selected subjects; graduates can top up to BTech in 1.5 years."
+  },
+  {
+    id: "htu-eng",
+    university: "Ho Technical University (HTU) / Takoradi Technical University (TTU)",
+    location: "Ho (Volta) / Takoradi (Western)",
+    category: "Technical & Private",
+    faculty: "Faculty of Engineering & Built Environment",
+    program: "HND Electrical/Electronic Engineering / Civil / Fashion Design",
+    cutoff: 34,
+    allowedDepts: ["Technical / Engineering", "General Science", "Visual Arts", "Home Economics", "NVTI / Vocational & TVET"],
+    requiredElectives: [],
+    acceptsD7: true,
+    entranceExam: "No Entrance Exam — Direct Practical & HND Admission",
+    notes: "Ideal pathway for Technical and NVTI Certificate II candidates."
+  },
+  {
+    id: "private-access",
+    university: "Central University / Valley View University / Wisconsin International University",
+    location: "Accra, Kumasi & Techiman Campuses",
+    category: "Technical & Private",
+    faculty: "School of Business, IT & Nursing",
+    program: "BSc. Business Administration / IT / Diploma Access Route",
+    cutoff: 36,
+    allowedDepts: ["General Science", "General Arts", "Business", "Home Economics", "Visual Arts", "Agricultural Science", "Technical / Engineering", "NVTI / Vocational & TVET"],
+    requiredElectives: [],
+    acceptsD7: true,
+    entranceExam: "No Entrance Exam — Direct Admission (1-Semester Access if D7 in Core)",
+    notes: "Flexible admission for candidates with D7/E8 seeking private degree progression."
+  }
+];
+
+const GRADES_LIST = ["A1", "B2", "B3", "C4", "C5", "C6", "D7", "E8", "F9"];
+
+let isUnlocked = false;
+let currentAssessment = null;
+let activeFilter = "ALL";
+
+function initPortal() {
+  const deptSelect = document.getElementById("shsDepartment");
+  if (!deptSelect) return;
+
+  deptSelect.innerHTML = "";
+  Object.keys(SHS_DEPARTMENTS).forEach(dept => {
+    const opt = document.createElement("option");
+    opt.value = dept;
+    opt.textContent = dept;
+    deptSelect.appendChild(opt);
+  });
+
+  document.querySelectorAll(".grade-dropdown").forEach(selectEl => {
+    selectEl.innerHTML = "";
+    GRADES_LIST.forEach(grade => {
+      const opt = document.createElement("option");
+      opt.value = grade;
+      opt.textContent = grade;
+      selectEl.appendChild(opt);
+    });
+  });
+
+  renderElectiveSelectors(deptSelect.value);
+
+  deptSelect.addEventListener("change", (e) => {
+    renderElectiveSelectors(e.target.value);
+  });
+
+  document.getElementById("evaluateBtn").addEventListener("click", runPlacementAssessment);
+  document.getElementById("payUnlockBtn").addEventListener("click", handlePaymentUnlock);
+  document.getElementById("askAdvisorBtn").addEventListener("click", handleAdvisorQuery);
+
+  document.querySelectorAll(".tab-btn").forEach(btn => {
+    btn.addEventListener("click", () => {
+      document.querySelectorAll(".tab-btn").forEach(b => b.classList.remove("active"));
+      btn.classList.add("active");
+      activeFilter = btn.dataset.filter;
+      if (currentAssessment) {
+        displayPrograms(currentAssessment.matchedPrograms);
+      }
+    });
+  });
+}
+
+function renderElectiveSelectors(department) {
+  const subjects = SHS_DEPARTMENTS[department] || [];
+  const container = document.getElementById("electiveRowsContainer");
+  const label = document.getElementById("electiveCountLabel");
+  label.textContent = `${subjects.length} official electives loaded for ${department}`;
+
+  container.innerHTML = "";
+  for (let i = 0; i < 4; i++) {
+    const row = document.createElement("div");
+    row.className = "elective-row";
+
+    const subjSelect = document.createElement("select");
+    subjSelect.className = "elective-subject-select";
+    subjects.forEach((subj, idx) => {
+      const opt = document.createElement("option");
+      opt.value = subj;
+      opt.textContent = subj;
+      if (idx === i) opt.selected = true;
+      subjSelect.appendChild(opt);
+    });
+
+    const gradeSelect = document.createElement("select");
+    gradeSelect.className = "elective-grade-select";
+    GRADES_LIST.forEach(g => {
+      const opt = document.createElement("option");
+      opt.value = g;
+      opt.textContent = g;
+      gradeSelect.appendChild(opt);
+    });
+
+    row.appendChild(subjSelect);
+    row.appendChild(gradeSelect);
+    container.appendChild(row);
+  }
+}
+
+function runPlacementAssessment() {
+  const candidateName = document.getElementById("candidateName").value.trim() || "Prospective Candidate";
+  const department = document.getElementById("shsDepartment").value;
+
+  const english = document.getElementById("coreEnglish").value;
+  const maths = document.getElementById("coreMaths").value;
+  const science = document.getElementById("coreScience").value;
+  const social = document.getElementById("coreSocial").value;
+
+  const subjectEls = document.querySelectorAll(".elective-subject-select");
+  const gradeEls = document.querySelectorAll(".elective-grade-select");
+
+  const electives = [];
+  const chosenSet = new Set();
+  for (let i = 0; i < subjectEls.length; i++) {
+    const subj = subjectEls[i].value;
+    const grd = gradeEls[i].value;
+    if (chosenSet.has(subj)) {
+      alert(`Duplicate elective selected: "${subj}". Please select 4 distinct elective subjects.`);
+      return;
+    }
+    chosenSet.add(subj);
+    electives.push({ subject: subj, grade: grd, point: GRADE_POINTS[grd] });
+  }
+
+  const engPt = GRADE_POINTS[english];
+  const mathPt = GRADE_POINTS[maths];
+  const sciPt = GRADE_POINTS[science];
+  const socPt = GRADE_POINTS[social];
+  const bestThirdCorePt = Math.min(sciPt, socPt);
+
+  const sortedElectives = [...electives].sort((a, b) => a.point - b.point);
+  const best3Electives = sortedElectives.slice(0, 3);
+  const electiveSum = best3Electives.reduce((acc, item) => acc + item.point, 0);
+
+  const aggregate = engPt + mathPt + bestThirdCorePt + electiveSum;
+
+  const coreWeak = engPt >= 7 || mathPt >= 7 || bestThirdCorePt >= 7;
+  const electiveWeak = best3Electives.some(e => e.point >= 7);
+  const hasD7OrWorse = coreWeak || electiveWeak;
+
+  const matchedPrograms = TERTIARY_PROGRAMS.filter(prog => {
+    if (!prog.allowedDepts.includes(department)) return false;
+    if (!prog.acceptsD7 && hasD7OrWorse) return false;
+    if (aggregate > prog.cutoff) return false;
+
+    if (prog.requiredElectives && prog.requiredElectives.length > 0) {
+      const passedElectives = electives
+        .filter(e => e.point <= 6)
+        .map(e => e.subject.toLowerCase());
+      const hasAllRequired = prog.requiredElectives.every(req =>
+        passedElectives.includes(req.toLowerCase())
+      );
+      if (!hasAllRequired) return false;
+    }
+    return true;
+  }).map(prog => {
+    let probability = "Competitive Match";
+    let badgeClass = "badge-comp";
+    if (!prog.acceptsD7 && aggregate <= prog.cutoff - 3) {
+      probability = "High Admission Probability";
+      badgeClass = "badge-high";
+    } else if (prog.acceptsD7 && hasD7OrWorse) {
+      probability = "D7 / TVET Alternative Route";
+      badgeClass = "badge-alt";
+    } else if (aggregate <= prog.cutoff - 2) {
+      probability = "High Admission Probability";
+      badgeClass = "badge-high";
+    }
+    return { ...prog, probability, badgeClass };
+  });
+
+  currentAssessment = {
+    candidateName,
+    department,
+    aggregate,
+    hasD7OrWorse,
+    matchedPrograms
+  };
+
+  updateAssessmentUI();
+}
+
+function updateAssessmentUI() {
+  const { candidateName, department, aggregate, hasD7OrWorse, matchedPrograms } = currentAssessment;
+
+  const resultsSection = document.getElementById("resultsSection");
+  resultsSection.classList.remove("hidden");
+
+  document.getElementById("candidateSubtitle").textContent = `${candidateName} • ${department} Track`;
+  document.getElementById("metricAggregate").textContent = String(aggregate).padStart(2, "0");
+  document.getElementById("metricTotal").textContent = `${matchedPrograms.length} Courses`;
+
+  const highCount = matchedPrograms.filter(p => p.probability.includes("High")).length;
+  document.getElementById("metricHighChance").textContent = `${highCount} High`;
+
+  const statusEl = document.getElementById("metricGradeStatus");
+  if (hasD7OrWorse) {
+    statusEl.textContent = "D7/E8 Present";
+    statusEl.style.color = "var(--amber-700)";
+  } else {
+    statusEl.textContent = "All A1–C6 Cleared";
+    statusEl.style.color = "var(--emerald-700)";
+  }
+
+  document.getElementById("d7AdvisoryBanner").classList.toggle("hidden", !hasD7OrWorse);
+
+  const nursingMatch = matchedPrograms.find(p => p.category === "Nursing & Health");
+  const teacherMatch = matchedPrograms.find(p => p.category === "Teacher Training");
+  const verdictBox = document.getElementById("trainingVerdictBox");
+
+  if (nursingMatch && teacherMatch) {
+    verdictBox.innerHTML = `<strong>Nursing &amp; Teacher Training Eligibility:</strong> With Aggregate <strong>${aggregate}</strong>, you qualify for both <strong>${nursingMatch.program}</strong> (Interview required) and <strong>4-Year B.Ed. Colleges of Education</strong> (Direct admission + allowance).`;
+  } else if (nursingMatch) {
+    verdictBox.innerHTML = `<strong>Health Training Eligibility:</strong> With Aggregate <strong>${aggregate}</strong>, you qualify for <strong>${nursingMatch.program}</strong> via Ministry of Health selection interview.`;
+  } else if (teacherMatch) {
+    verdictBox.innerHTML = `<strong>Teacher Training Eligibility:</strong> With Aggregate <strong>${aggregate}</strong>, you qualify for <strong>Public Colleges of Education (B.Ed.)</strong>.`;
+  } else {
+    verdictBox.innerHTML = `<strong>Nursing &amp; Teacher Training Note:</strong> Public Diploma Nursing (Cut-off 24) and Colleges of Education (Cut-off 28) require A1–C6 in Core &amp; Electives. See your qualifying Technical &amp; Access programs below.`;
+  }
+
+  document.getElementById("gateCountText").textContent = matchedPrograms.length;
+  displayPrograms(matchedPrograms);
+
+  resultsSection.scrollIntoView({ behavior: "smooth" });
+}
+
+function displayPrograms(programs) {
+  const container = document.getElementById("programsContainer");
+  container.innerHTML = "";
+
+  const filtered = activeFilter === "ALL"
+    ? programs
+    : programs.filter(p => p.category === activeFilter);
+
+  if (filtered.length === 0) {
+    container.innerHTML = `<div class="program-item"><p style="color: var(--text-muted); font-size: 14px;">No programs found under this specific filter for your current grade profile. Switch to <strong>All Qualifying Programs</strong> to view all available pathways.</p></div>`;
+    return;
+  }
+
+  const visiblePrograms = isUnlocked ? filtered : filtered.slice(0, 2);
+
+  visiblePrograms.forEach(prog => {
+    const card = document.createElement("div");
+    card.className = "program-item";
+    card.innerHTML = `
+      <div class="prog-top">
+        <div>
+          <div class="prog-uni">${prog.university}</div>
+          <div class="prog-title">${prog.program}</div>
+        </div>
+        <span class="badge ${prog.badgeClass}">${prog.probability}</span>
+      </div>
+      <div class="prog-meta">
+        <div><strong>Faculty / School:</strong> ${prog.faculty}</div>
+        <div><strong>Campus Location:</strong> ${prog.location}</div>
+        <div><strong>Cut-Off Aggregate:</strong> ${prog.cutoff} (Yours: ${currentAssessment.aggregate})</div>
+        <div><strong>Entrance Exam / Screening:</strong> ${prog.entranceExam}</div>
+      </div>
+      <p style="font-size: 12.5px; color: var(--text-muted); margin-top: 8px;">
+        <strong>Advisory Note:</strong> ${prog.notes}
+      </p>
+    `;
+    container.appendChild(card);
+  });
+}
+
+function handlePaymentUnlock() {
+  const btn = document.getElementById("payUnlockBtn");
+  btn.textContent = "Verifying Payment Confirmation...";
+  btn.disabled = true;
+
+  setTimeout(() => {
+    isUnlocked = true;
+    const receiptRef = "DW-" + Math.floor(100000 + Math.random() * 900000);
+
+    document.getElementById("paywallGate").classList.add("hidden");
+    document.getElementById("filterTabs").classList.remove("hidden");
+    document.getElementById("printPdfBtn").classList.remove("hidden");
+    document.getElementById("counselorSection").classList.remove("hidden");
+
+    document.getElementById("printCandidateName").textContent = currentAssessment.candidateName;
+    document.getElementById("printDepartment").textContent = currentAssessment.department;
+    document.getElementById("printReceiptRef").textContent = receiptRef;
+
+    displayPrograms(currentAssessment.matchedPrograms);
+  }, 900);
+}
+
+function handleAdvisorQuery() {
+  const input = document.getElementById("advisorQuestion");
+  const replyBox = document.getElementById("advisorReply");
+  const q = input.value.trim();
+  if (!q || !currentAssessment) return;
+
+  const { aggregate, department, matchedPrograms, hasD7OrWorse } = currentAssessment;
+  replyBox.classList.remove("hidden");
+
+  let advice = "";
+  const lowerQ = q.toLowerCase();
+
+  if (lowerQ.includes("nursing") || lowerQ.includes("health")) {
+    advice = hasD7OrWorse
+      ? `With a D7/E8 in your core or elective subjects, direct Diploma in Registered General Nursing (RGN) is restricted because NMC strictly requires A1–C6. However, you can apply for <strong>Nurse Assistant Clinical (NAC)</strong> or enroll in a private university access program to rewrite the single weak subject while studying.`
+      : `With Aggregate <strong>${aggregate}</strong> in ${department}, you are eligible to purchase the Ministry of Health (MOH) voucher. Note that Nursing Training requires passing both the online screening and a physical panel interview, whereas a university BSc. Nursing program (such as UDS) depends strictly on your aggregate cut-off.`;
+  } else if (lowerQ.includes("teacher") || lowerQ.includes("education") || lowerQ.includes("college")) {
+    advice = `Public Colleges of Education offer a 4-Year B.Ed. affiliated to major public universities (UG, KNUST, UCC, UDS, UEW) with no entrance examination for candidates holding A1–C6 in English, Core Maths, and 3 Electives, plus monthly student teacher allowances.`;
+  } else {
+    const topProg = matchedPrograms[0];
+    advice = topProg
+      ? `Based on your Aggregate <strong>${aggregate}</strong> (${department}), your strongest placement option is <strong>${topProg.program}</strong> at <strong>${topProg.university}</strong> (${topProg.location}). Make sure you apply early before the admissions portal closes, and keep a backup choice in a Technical University or College of Education.`
+      : `Your current aggregate requires targeted Technical University (HND) or Private University Access pathways. Focus on programs marked <strong>D7 / TVET Alternative Route</strong> in your unlocked report above.`;
+  }
+
+  replyBox.innerHTML = `<strong>Admissions Desk Guidance:</strong> ${advice}`;
+}
+
+if (document.readyState === "loading") {
+  document.addEventListener("DOMContentLoaded", initPortal);
+} else {
+  initPortal();
+}
+
+  </script>
+</body>
+</html>
